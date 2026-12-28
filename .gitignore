@@ -1,0 +1,5 @@
+.DS_Store
+node_modules/
+# Écrits par Claude Code quand il charge le mod avec --plugin-dir
+.claude-plugin/types/
+/tsconfig.json

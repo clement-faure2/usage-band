@@ -1,0 +1,14 @@
+{
+  "name": "clement-faure2",
+  "description": "Mods Claude Code de clement-faure2",
+  "owner": {
+    "name": "clement-faure2"
+  },
+  "plugins": [
+    {
+      "name": "usage-band",
+      "source": "./",
+      "description": "Bandeau au-dessus du prompt de Claude Code : limites de 5 h et de la semaine, contexte, temps avant le reset, prix estimé et prévision."
+    }
+  ]
+}
